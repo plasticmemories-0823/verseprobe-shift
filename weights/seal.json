@@ -1,0 +1,19 @@
+{
+  "task": 1,
+  "scope": "full",
+  "policy": "learned",
+  "files": {
+    "build_submission.py": "c7ebe62daeaca3bab69acc3f6db975c34e5b406929d8745735d448550ff3926d",
+    "reader/duet.py": "2ddb67eb9c037584d238b3c22fb3042b962a34df3a58c064e79c00eb7c59e0d0",
+    "reader/verified.py": "f4fa2a93e01aded7819c6375e04279abd33da02e974cccb9c0aa1406acd7266f",
+    "reproduce.py": "26a57cab0ae440b41f5fc4ab082c796df6ef35739dbc1d454eaef1d33fe50d87",
+    "run.py": "5f0146c1e2eb9c457a6d4df02f6d7ec90fba8dd397b56a30ee25a94f09fa8c29",
+    "study/crossfit.py": "03e5b1a46f79cb1376c5b7a9b390702669db75e402ce02b72a0957c45417b44f",
+    "study/split.py": "87eeb0e0d396b47ebef91246b3097cd93257d858f86df84f2ed96e05866e6fb1",
+    "verse/assess.py": "e86619b013d952e7ebe719879c12df736b9da090bd0321b9c8633a03cfa3268b",
+    "verse/detector.py": "93aaff43d5630f826d665d54588b07a63d9948a449a59b295304404fc84dbb52",
+    "weights/confirmation.json": "3735001a13fb657c3a95ed51a5d916b030128cba0a12e1b98c19429873ec3d7b",
+    "weights/fusion.json": "d521dcdbb703b54d35b7f7af4f92abcb7d632f5b8e17358d991035d795dca563"
+  },
+  "scope_note": "Complete Task 1 deployment, fitted on 15564 training triples with 830 calibration triples."
+}

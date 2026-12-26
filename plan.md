@@ -1,0 +1,20 @@
+# Typography-normalized specialist for Task 1
+
+This plan was fixed before any specialist training, using only the public training splits.
+The main comparison is the deployed, fitted two-reader decision from VerseProbe.
+In five-fold development cross-calibration, 90 of its 114 clean errors were between
+human passages and human drafts subsequently refined by a model.
+
+## Training
+* Use the original 15,564 fitting triples. Keep all 830 development triples out of gradient updates. The 2,806 historical triples remain unopened for this study until the development decision has been recorded.
+* Train one independent XLM-R Base reader from the public revision, on the human and refined member only. Normalize NFKC, common quote and dash styles, zero-width format controls and whitespace. Both documents in a pair use a common crop offset and token budget. No discontinuous crops. Six pairs per update. Width 320, with probability 0.2 choose 160 or 224. Use a uniformly random crop location.
+* Replace the last linear layer by two outputs, freezing embeddings and the first two blocks. Seed 1009. Retain the shared optimizer recipe with peak LR 0.000022, three epochs, 0.78 smoothed binary cross-entropy on individual passages and 0.22 paired logistic ranking on the half-difference between member margins. Smoothing 0.02 for class cross-entropy and paired target 0.99.
+* At inference average margins from three width-320 contiguous spans at fractions 0.08, 0.50, 0.92 of the allowed starting range. Average uniformly, even on short documents. Every query takes exactly one text. Choose the epoch with highest human/refined development AUC on normalized clean passages. Break ties by earlier epoch.
+
+## Calibration and comparison
+* Freeze the original generated-class routing. When it selects either human or refined, choose between those labels using a nonnegative logistic fit to the original fitted pair logit difference and the new margin. Bound scales to [0, 4], shrink coefficients to [1, 0, 0] with L2 coefficient 0.0025. Calibrate using clean human and refined passages only. Keep a reader-weight-zero counterfactual to distinguish binary recalibration from genuinely new evidence.
+* In five component-disjoint folds on the 830 development triples, estimate both the original three-way coefficients and the two-way adjustment entirely on the complement. Never recalibrate on shifted passages. The deployment fit uses all 830 triples. The 830 triples select epochs and calibration so results on them are exploratory.
+* Conditions: original text; centered 60% token excerpt as in the original benchmark; and typography normalization of the full text for all readers. For centered excerpts apply the crop to each representation's tokens, since tokenization differs under normalization. Report macro-F1, per-class F1, confusion matrices, paired changes, wins, losses, and 95% paired bootstrap intervals over original groups (2,048 resamples with fixed model fits). Report source length slices at 512 and 896 original human tokens, keeping triples together.
+* Admit a candidate for historical comparison only if its clean development macro-F1 increases by at least 0.001, it beats the binary recalibration control on clean text, the two shift scores average at least 0.001 above the original, the worst of the three scores improves, and neither shift drops more than 0.002. If not admitted, do not open the historical partition or revise these thresholds.
+* If admitted, lock model, parameters and source hashes before one historical comparison of the same conditions. Recommend replacing the accepted entry only if clean historical paired 95% lower bound is positive, worst-condition macro-F1 improves, average shift performance improves and no condition falls more than 0.001. The historical data were seen by an older detector in earlier studies. These tests cannot prove performance under actual domain shift.
+* This study never reads the competition test input or predictions. Keep all checkpoint binaries, training-derived text, per-passage scores, caches, personal information and credentials out of any source release.

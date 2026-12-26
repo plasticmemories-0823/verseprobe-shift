@@ -1,0 +1,61 @@
+{
+  "ablation": "calibrated_first",
+  "checkpoints": [
+    "82ee7d81d891c82174d3b531727a9671d9ecf0298afc3890dd35b80cf4aa0014",
+    "a4a0927e799982a749f48979036bafbd044b9e8fa87ede9e6663049f2648e2bc"
+  ],
+  "code": {
+    "reader/calibration.py": "6c9a77318b5fdeca7d85639e258e951c1c6e6a7f64e12bffaeacdc08651c7612",
+    "reader/classify.py": "5b0ebba0be84aceff1286b63602973452c09817d2e661ceaa2730bff15887096",
+    "reader/encoder.py": "f4f515b76602368159abba423421cfa2b1f2077984de1033cf72bc07bbce112a",
+    "reader/reliability.py": "d51558f56c7c2e847a1c3181f96c0a4e79c6abe8f2f72bea140325092fdbd4e6",
+    "reader/windows.py": "4a27aa370170629f2f016d9c13f0449a84b45f0249f74db01a806318a4a48b34",
+    "study/fit_author.py": "cf09859abe9b4054c66b7f7cecfcc0c69dda60a8544c36245f3d9ecdfa198f3d",
+    "study/paired_f1.py": "9bf17a5531d5abadd2397a97e0dd71ba80be14f70dc074eb94b911c41d04684f",
+    "study/passage_cache.py": "da9d9c77f9a13343b9c32658b08a6c8b1bcc4a2ca99f23499a9a481833dbaa68",
+    "study/score_transfer.py": "b77c436b3391668ebc638dfcad6f4bf2e96ab6fa75674e7f99c214abb106ed89",
+    "study/window_calibrate.py": "9f7a62d69222fbbdb05ac12fb773c8b3f61d60e3225fe94a0e4ac1f556942a99",
+    "study/window_eval.py": "d78dfc09d0308547c695072258cb0c6647906eaa256cf1ab7af5d50019354bbc",
+    "verse/predict.py": "3cacaf7be90dd2930cfb2c570628404923938308b510a21fcaf560cb577a7d75",
+    "verse/records.py": "338c838879307f269a812f198f86b431afccf52354e0fe2d52458503dc8b09cf"
+  },
+  "models": {
+    "calibrated_first": {
+      "offset": [
+        0.8303028679334795,
+        -0.8551195909516076,
+        0.02481672301812808
+      ],
+      "weights": [
+        1.0,
+        0.0
+      ]
+    },
+    "learned": {
+      "offset": [
+        0.90244350007045,
+        -0.9872955737281849,
+        0.08485207365773494
+      ],
+      "weights": [
+        0.7268768463407527,
+        0.27312315365924733
+      ]
+    }
+  },
+  "penalty": 0.0025,
+  "primary": "learned",
+  "recipes": [
+    [
+      288,
+      137
+    ],
+    [
+      384,
+      551
+    ]
+  ],
+  "source_training_only": "2b888fdfc8ae1610086b4c38e499ab995ca2755a11739a8bebdf46a38d45ad30",
+  "task": 1,
+  "trial": "8efa466a1c7be26b3388b209ed39e1a1dda447634b7953f2cc4dd98de9fcb638"
+}

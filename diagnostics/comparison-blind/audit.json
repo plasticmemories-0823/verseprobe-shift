@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "stage": "blind",
+  "summary_sha256": "e86b27628307f9138202b4481018e16c58ce291246098538b5850d768fe30c59",
+  "source_groups": 2806,
+  "projections": 3,
+  "length_slices": 9,
+  "verified_confusion_matrices": 36,
+  "verified_win_loss_pairs": 24,
+  "trained_on_official_examples_only": true,
+  "admission_passed": true
+}

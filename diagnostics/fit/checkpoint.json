@@ -1,0 +1,41 @@
+{
+  "config": {
+    "training": {
+      "width": 320,
+      "epochs": 3,
+      "seed": 1009,
+      "groups": 6,
+      "lr": 2.2e-05,
+      "frozen": 2,
+      "paired_gain": 0.22,
+      "smoothing": 0.02,
+      "pair_target": 0.99,
+      "short_probability": 0.2,
+      "short_budgets": [
+        160,
+        224
+      ],
+      "offsets": [
+        0.08,
+        0.5,
+        0.92
+      ],
+      "vocabulary": "native tokenizer after NFKC and light typography normalization"
+    },
+    "check_groups": 830,
+    "fit_groups": 15564,
+    "input_cache": "f413eb2a3901730afcb1d08792e91fd209ed47838085055f57520e8c297d4349",
+    "source": {
+      "specialist.py": "102d8a802ab69363d391abca2253508125422fa722f7e06e485651f745a664b9",
+      "specialist_data.py": "4a2df3fc00daca947decda11fbb7455631d7b68744f645af83935a8bf5fd07ab",
+      "specialist_train.py": "2fe4344652c0c36e4b3bde1d42f748ad4a2f14eba8a0ec3bf75956416139be86"
+    },
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "torch": "2.8.0+cu128",
+    "device": "cuda",
+    "smoke": false
+  },
+  "epoch": 3,
+  "development_auc": 0.9894266221512557,
+  "weights": "e0984f49238030ae4b040d503a726b1ff06be407e3e20e9af9f09aaf00c46935"
+}

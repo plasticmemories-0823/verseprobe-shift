@@ -1,0 +1,38 @@
+{
+  "stamp": {
+    "code": {
+      "plan.md": "d710f0037c020482d79c9e9cf74e34a273c8be79e081463d8677d1763a959de5",
+      "specialist.py": "102d8a802ab69363d391abca2253508125422fa722f7e06e485651f745a664b9",
+      "specialist_train.py": "2fe4344652c0c36e4b3bde1d42f748ad4a2f14eba8a0ec3bf75956416139be86",
+      "specialist_data.py": "4a2df3fc00daca947decda11fbb7455631d7b68744f645af83935a8bf5fd07ab",
+      "specialist_fit.py": "b7ab2f4a717ac142afa2eff09b5f628819eed95ccb8d6dd68d03efa2b24f5d68",
+      "specialist_eval.py": "588725f1f6391563e56dac7bbb0d1b7c2a6e10f71a95c2267962b9c29d2e5acd"
+    },
+    "checkpoint": "b941c28d62610fc4095d92971ff6f6e694e0d3a01030e5123590244fd24034bf",
+    "weights": "e0984f49238030ae4b040d503a726b1ff06be407e3e20e9af9f09aaf00c46935",
+    "frozen_fusion": "d521dcdbb703b54d35b7f7af4f92abcb7d632f5b8e17358d991035d795dca563"
+  },
+  "fixed": {
+    "pair": {
+      "weights": [
+        0.7268768463407527,
+        0.27312315365924733
+      ],
+      "offset": [
+        0.90244350007045,
+        -0.9872955737281849,
+        0.08485207365773494
+      ]
+    },
+    "control": [
+      1.1031250224578761,
+      0.0,
+      -0.12784958788465878
+    ],
+    "candidate": [
+      0.576155898335802,
+      0.647605222706913,
+      -0.6267609591749447
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "settings": {
+    "epochs": 3,
+    "length": 288,
+    "groups": 6,
+    "accum": 1,
+    "freeze": 2,
+    "lr": 2.4e-05,
+    "relative": 0.24,
+    "smoothing": 0.018,
+    "seed": 137,
+    "limit": 80,
+    "device": "cuda",
+    "smoke": false,
+    "full": false,
+    "torch": "2.8.0+cu128",
+    "backbone_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "cache_sha256": "cea51f27226b5a6f015c4bce692dce2b459ab6cd7c89014145fe9409ad73ff16",
+    "fit_triples": 15564,
+    "check_triples": 830,
+    "check_scope": "official training data only"
+  },
+  "epoch": 2,
+  "weights": "13eabf5d6dd2d9959e1cd70acdcfe4cf93a5bd7214bac61c981ce225cb4d35ed",
+  "metrics": {
+    "ends": {
+      "macro_f1": 0.9320908163836908,
+      "class_f1": [
+        0.9135646687697161,
+        0.9758681577398469,
+        0.9068396226415094
+      ],
+      "confusion": [
+        [
+          724,
+          10,
+          96
+        ],
+        [
+          0,
+          829,
+          1
+        ],
+        [
+          31,
+          30,
+          769
+        ]
+      ]
+    },
+    "center": {
+      "macro_f1": 0.9134514693597692,
+      "class_f1": [
+        0.9121706398996235,
+        0.952050837666089,
+        0.8761329305135952
+      ],
+      "confusion": [
+        [
+          727,
+          9,
+          94
+        ],
+        [
+          0,
+          824,
+          6
+        ],
+        [
+          37,
+          68,
+          725
+        ]
+      ]
+    },
+    "combined": {
+      "macro_f1": 0.9479335071897091,
+      "class_f1": [
+        0.9353421217827997,
+        0.9799291617473436,
+        0.928529238038984
+      ],
+      "confusion": [
+        [
+          745,
+          8,
+          77
+        ],
+        [
+          0,
+          830,
+          0
+        ],
+        [
+          18,
+          26,
+          786
+        ]
+      ]
+    }
+  }
+}
